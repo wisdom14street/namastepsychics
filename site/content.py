@@ -172,7 +172,7 @@ def pages():
     phone_people = [k for k in R if R[k]['phone']]
     pf = [('Do phone readings cost more?', 'No. A reader charges the same for a call as for a seat at the table.'),
           ('Who calls whom?', 'The reader calls the number on your booking at the appointment time.'),
-          ('What about video?', 'Remote readings are booked as phone sessions right now. If you would prefer video, ring ' + G.PHONE + ' to ask about it.'),
+          ('What about video?', 'Yes. Private Video Readings are available with 19 of our readers. Book a set time on the reader\'s Square page and choose a Private Video Reading (Jennifer\'s is Private Video Hypnotherapy). Your join link arrives by email; no app needed. Start at <a href="https://namastebookshop.com/pages/book-a-reading?utm_source=namastepsychics.com&amp;utm_medium=referral&amp;utm_campaign=sister_site#nbx-video">Book a reading</a>.'),
           ('Can I change the time?', 'The booking page asks for at least six hours\' notice to cancel or reschedule.')]
     ph = (f'<section class="pg"><h1>Psychic readings by phone</h1><p class="lead">You don\'t need to live in New York to sit with one of our psychics. Book a phone session, pay ahead, and your reader rings you at the time you picked.</p>'
           f'<ol class="steps"><li><b>Choose a reader</b> below.</li><li><b>Pick "Phone Session"</b> and a length: 15, 30, 45 or 60 minutes (not every reader offers every length).</li>'
