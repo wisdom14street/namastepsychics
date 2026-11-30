@@ -28,14 +28,16 @@ TYPES = [
   [('catherine-marks', 'Works as a medium as well as a psychic tarot reader.'),
    ('lizanne', 'An intuitive medium for about ten years; begins with your question and blends cards with mediumship.'),
    ('sophia-strange', 'A psychic medium and poet; her Ancestral reading focuses on loved ones, and each session ends with a poem written for you.'),
-   ('high-priestess-judith', 'Combines tarot, astrology and mediumship and works with spirit guides from the traditions she was initiated in.')]),
+   ('high-priestess-judith', 'Combines tarot, astrology and mediumship and works with spirit guides from the traditions she was initiated in.'),
+   ('gretchen-wylder', 'A tarot reader and medium, reading professionally since 2014, including Halloween seasons in Salem.')]),
  ('astrology', 'Astrology readings', 'Astrology', 'Sessions built on a chart of the sky when you were born, and on where the planets sit now.',
   'An astrologer needs your birth date, and usually your birth time and city, to cast a chart. Expect a session about timing, themes and cycles more than yes-or-no answers.',
   [('priya', 'Comes from a family of astrologers, has two decades of client work behind her, and blends Eastern and Western charts; Chiron is her specialty.'),
    ('casey-deamoira', 'Hellenistic astrology combined with the Thoth tarot; natal readings or this-week transits.'),
    ('alexander-d-santiago', 'Reads both Western and Vedic charts, with gemstone, mantra or flower-essence suggestions.'),
    ('mychal-a-bryan', 'Teaches astrology through a school he started and has written books on traditional and medical astrology; his chart sessions last an hour.'),
-   ('dainichi-lazuli', 'Vedic astrology alongside tarot, numerology, runes and aura readings.')]),
+   ('dainichi-lazuli', 'Vedic astrology alongside tarot, numerology, runes and aura readings.'),
+   ('bubblesz', 'A tarot reader, astrologist, clairvoyant, yogi and somatic coach; astrology and intuitive coaching sessions as well as tarot.')]),
  ('oracle-and-lenormand', 'Oracle and Lenormand readings', 'Oracle & Lenormand', 'Card readings that use decks other than tarot.',
   'Each oracle deck invents its own cards and rules, so two oracle readings can feel nothing alike. Lenormand uses 36 small, literal cards that combine into short, concrete answers.',
   [('lu-camy', 'Reads with the Soul Synergy Oracle Deck, which she wrote and illustrated, focusing on patterns and subconscious emotions.'),
@@ -157,8 +159,8 @@ def pages():
               f'{one} Learn how {short.lower()} sessions work and see which of our psychics offer them.', body,
               crumbs=[('Home', '/'), ('Kinds of readings', '/kinds-of-readings/'), (title, f'/kinds-of-readings/{slug}/')])
     groups = [('Psychic and intuitive', ['catherine-marks', 'rebecca-martinez', 'brinly-erin', 'andrea-dopewitchkira']),
-              ('Mediums', ['lizanne', 'sophia-strange', 'high-priestess-judith']),
-              ('Astrologers', ['priya', 'casey-deamoira', 'alexander-d-santiago', 'mychal-a-bryan', 'dainichi-lazuli']),
+              ('Mediums', ['lizanne', 'sophia-strange', 'high-priestess-judith', 'gretchen-wylder']),
+              ('Astrologers', ['priya', 'casey-deamoira', 'alexander-d-santiago', 'mychal-a-bryan', 'dainichi-lazuli', 'bubblesz']),
               ('Oracle, Lenormand and hypnosis', ['lu-camy', 'mallika', 'jennifer-shanteau'])]
     lines = {k: l for t in TYPES for k, l in t[5]}
     lines.update({'anthony-fusco': 'Has read the Voyager deck for some twenty-five years; often asked about work, love and when things will move.', 'damon-stang': 'A professional reader of 25-plus years whose card work draws on folk magic.'})
@@ -169,7 +171,7 @@ def pages():
     G.add('/readers/', 'Psychic Readers, Mediums & Astrologers | Namaste Psychics',
           'Meet the psychics, mediums and astrologers of Namaste Psychics in Manhattan, with starting prices, phone options and a profile for each.', rd,
           crumbs=[('Home', '/'), ('Readers', '/readers/')])
-    phone_people = [k for k in R if R[k]['phone']]
+    phone_people = sorted((k for k in R if R[k]['phone']), key=lambda k: R[k]['name'].lower())
     pf = [('Do phone readings cost more?', 'No. A reader charges the same for a call as for a seat at the table.'),
           ('Who calls whom?', 'The reader calls the number on your booking at the appointment time.'),
           ('What about video?', 'Yes. Private Video Readings are available with 19 of our readers. Book a set time on the reader\'s Square page and choose a Private Video Reading (Jennifer\'s is Private Video Hypnotherapy). Your join link arrives by email; no app needed. Start at <a href="https://namastebookshop.com/pages/book-a-reading?utm_source=namastepsychics.com&amp;utm_medium=referral&amp;utm_campaign=sister_site#nbx-video">Book a reading</a>.'),
@@ -188,8 +190,8 @@ def pages():
           ('What if something feels off?', 'You can end a session whenever you like. If you have a concern about a session afterward, write to ' + G.EMAIL + '.'),
           ('Are readings medical or legal advice?', 'No. A reading is for reflection and perspective. Health, legal, money and mental-health decisions belong with qualified professionals.')]
     bb = ('<section class="pg"><h1>Before you book a psychic reading</h1><p class="lead">A few honest notes so the session feels worth it.</p><dl class="faq">'
-          + ''.join(f'<dt>{q}</dt><dd>{a}</dd>' for q, a in bq) + f'</dl><h2>Prices</h2><p>Most of our psychics charge $35 for 15 minutes. Some specialists charge more; a 1-hour astrology chart session, for example, can cost up to about $270. '
-          f'Your total appears on the booking screen before any payment.</p><p><a class="cta" href="{E(NB_BOOK)}">Book a reading</a> <a href="/readers/">See psychics and prices</a></p></section>')
+          + ''.join(f'<dt>{q}</dt><dd>{a}</dd>' for q, a in bq) + f'</dl><h2>Prices</h2><p>Most online bookings show $36.51 for 15 minutes on Square; some specialists start at $41.68, and a 1-hour astrology chart session can cost $372.60. '
+          f'That figure is the total Square shows when you book online. You confirm it before any payment.</p><p><a class="cta" href="{E(NB_BOOK)}">Book a reading</a> <a href="/readers/">See psychics and prices</a></p></section>')
     G.add('/before-you-book/', 'Before You Book a Psychic Reading: Honest Answers | Namaste Psychics',
           'How to choose a psychic reader, what to bring, typical prices with Namaste Psychics, and what a psychic reading cannot do.', bb,
           ld=[G.faq_ld(bq)], crumbs=[('Home', '/'), ('Before you book', '/before-you-book/')])
