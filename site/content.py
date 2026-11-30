@@ -16,12 +16,14 @@ R = json.load(open(os.path.join(os.path.dirname(__file__), 'readers.json')))
 TYPES = [
  ('clairvoyant', 'Clairvoyant readings', 'Clairvoyant', 'Readers who describe what they "see" as images or scenes while they read for you.',
   'In a clairvoyant session the reader describes impressions that come to them as pictures. Several of our clairvoyant readers also lay tarot cards, using the spread as a frame for what they pick up.',
-  [('catherine-marks', 'Describes herself as a clairvoyant dimensional coach and conscious channel; reports psychic memories from early childhood.'),
+  [('adama-the-alchemist', 'A third-generation spiritual advisor; clairaudient and clairvoyant tarot, with a focus on self-empowerment and life transitions.'),
+   ('catherine-marks', 'Describes herself as a clairvoyant dimensional coach and conscious channel; reports psychic memories from early childhood.'),
    ('brinly-erin', 'Clairvoyant and clairaudient; many of her sessions center on self-worth, healing and confidence.'),
    ('andrea-dopewitchkira', 'Clairvoyant and claircognizant, with a background in anthropology and psychology she brings into the conversation.')]),
  ('clairaudient', 'Clairaudient readings', 'Clairaudient', 'Readers who work from what they "hear": words, phrases or a voice of guidance.',
   'Clairaudience is the sense of receiving information as sound or words. A clairaudient reader may pause, listen and then repeat a phrase that came through.',
-  [('rebecca-martinez', 'Hears guidance while she reads the cards, and works in Spanish as easily as English.'),
+  [('adama-the-alchemist', 'A third-generation spiritual advisor; clairaudient and clairvoyant tarot, with a focus on self-empowerment and life transitions.'),
+   ('rebecca-martinez', 'Hears guidance while she reads the cards, and works in Spanish as easily as English.'),
    ('brinly-erin', 'Hears guides as well as seeing images; also reads on love, money, career and friendship.')]),
  ('mediumship', 'Mediumship', 'Mediumship', 'Sessions that reach toward loved ones who have passed, or toward spirit guides.',
   'A mediumship reading is aimed at messages from loved ones who have passed or from guides. It can be emotional, so many people prefer a longer session. No reader can promise that a particular person will come through.',
@@ -158,7 +160,7 @@ def pages():
         G.add(f'/kinds-of-readings/{slug}/', f'{title} in NYC | Namaste Psychics',
               f'{one} Learn how {short.lower()} sessions work and see which of our psychics offer them.', body,
               crumbs=[('Home', '/'), ('Kinds of readings', '/kinds-of-readings/'), (title, f'/kinds-of-readings/{slug}/')])
-    groups = [('Psychic and intuitive', ['catherine-marks', 'rebecca-martinez', 'brinly-erin', 'andrea-dopewitchkira', 'tyler-t-mann-tarot']),
+    groups = [('Psychic and intuitive', ['adama-the-alchemist', 'catherine-marks', 'rebecca-martinez', 'brinly-erin', 'andrea-dopewitchkira', 'tyler-t-mann-tarot']),
               ('Mediums', ['lizanne', 'sophia-strange', 'high-priestess-judith', 'gretchen-wylder']),
               ('Astrologers', ['priya', 'casey-deamoira', 'alexander-d-santiago', 'mychal-a-bryan', 'dainichi-lazuli', 'bubblesz']),
               ('Oracle, Lenormand and hypnosis', ['lu-camy', 'mallika', 'jennifer-shanteau'])]
