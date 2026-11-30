@@ -158,12 +158,12 @@ def pages():
         G.add(f'/kinds-of-readings/{slug}/', f'{title} in NYC | Namaste Psychics',
               f'{one} Learn how {short.lower()} sessions work and see which of our psychics offer them.', body,
               crumbs=[('Home', '/'), ('Kinds of readings', '/kinds-of-readings/'), (title, f'/kinds-of-readings/{slug}/')])
-    groups = [('Psychic and intuitive', ['catherine-marks', 'rebecca-martinez', 'brinly-erin', 'andrea-dopewitchkira']),
+    groups = [('Psychic and intuitive', ['catherine-marks', 'rebecca-martinez', 'brinly-erin', 'andrea-dopewitchkira', 'tyler-t-mann-tarot']),
               ('Mediums', ['lizanne', 'sophia-strange', 'high-priestess-judith', 'gretchen-wylder']),
               ('Astrologers', ['priya', 'casey-deamoira', 'alexander-d-santiago', 'mychal-a-bryan', 'dainichi-lazuli', 'bubblesz']),
               ('Oracle, Lenormand and hypnosis', ['lu-camy', 'mallika', 'jennifer-shanteau'])]
     lines = {k: l for t in TYPES for k, l in t[5]}
-    lines.update({'anthony-fusco': 'Has read the Voyager deck for some twenty-five years; often asked about work, love and when things will move.', 'damon-stang': 'A professional reader of 25-plus years whose card work draws on folk magic.'})
+    lines.update({'anthony-fusco': 'Has read the Voyager deck for some twenty-five years; often asked about work, love and when things will move.', 'damon-stang': 'A professional reader of 25-plus years whose card work draws on folk magic.', 'tyler-t-mann-tarot': 'Reads like a motivational coach and keeps the advice practical.'})
     profiles(lines)
     rd = ('<section class="pg"><h1>Our psychics</h1><p class="lead">Open a profile for prices and booking. Those marked "phone sessions" also read by phone.</p>'
           + ''.join(f'<h2>{g}</h2><ul class="people">' + ''.join(person(k, lines[k]) for k in ks) + '</ul>' for g, ks in groups)
