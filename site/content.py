@@ -19,7 +19,7 @@ TYPES = [
   [('adama-the-alchemist', 'A third-generation spiritual advisor; clairaudient and clairvoyant tarot, with a focus on self-empowerment and life transitions.'),
    ('catherine-marks', 'Describes herself as a clairvoyant dimensional coach and conscious channel; reports psychic memories from early childhood.'),
    ('brinly-erin', 'Clairvoyant and clairaudient; many of her sessions center on self-worth, healing and confidence.'),
-   ('andrea-dopewitchkira', 'Clairvoyant and claircognizant, with a background in anthropology and psychology she brings into the conversation.')]),
+   ('andrea-dopewitchkira', 'A transpersonal life coach with 10+ years of clairvoyant and claircognizant-led divination practice.')]),
  ('clairaudient', 'Clairaudient readings', 'Clairaudient', 'Readers who work from what they "hear": words, phrases or a voice of guidance.',
   'Clairaudience is the sense of receiving information as sound or words. A clairaudient reader may pause, listen and then repeat a phrase that came through.',
   [('adama-the-alchemist', 'A third-generation spiritual advisor; clairaudient and clairvoyant tarot, with a focus on self-empowerment and life transitions.'),
